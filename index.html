@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Watch Netflix movies &amp; TV shows online or stream right to your smart TV, game console, PC, Mac, mobile, tablet and more."
+    />
+    <meta name="theme-color" content="#0066FF" />
+    <title>New Netflix - Watch TV Shows Online, Watch Movies Online</title>
+
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      @keyframes slideInRight {
+        from {
+          transform: translateX(400px);
+          opacity: 0;
+        }
+        to {
+          transform: translateX(0);
+          opacity: 1;
+        }
+      }
+
+      @keyframes slideOutRight {
+        from {
+          transform: translateX(0);
+          opacity: 1;
+        }
+        to {
+          transform: translateX(400px);
+          opacity: 0;
+        }
+      }
+    </style>
+    <style>
+      .language-dropdown.show {
+        opacity: 1 !important;
+        transform: translateY(0) !important;
+        pointer-events: auto !important;
+      }
+
+      .language-option.active {
+        background: rgba(0, 102, 255, 0.3);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header
+      class="header"
+      role="banner"
+      style="
+        transition: 0.3s;
+        background: linear-gradient(
+          rgba(0, 0, 0, 0.9) 0%,
+          rgba(0, 0, 0, 0.7) 100%
+        );
+        box-shadow: rgba(0, 0, 0, 0.5) 0px 2px 10px;
+        transform: translateY(0px);
+      "
+    >
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+          <div class="logo">
+            <h1 class="logo-text">NETFLIX</h1>
+          </div>
+          <div class="nav-actions">
+            <div class="language-selector">
+              <button
+                class="language-btn"
+                aria-haspopup="true"
+                aria-expanded="false"
+                aria-label="Select language"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                  ></path>
+                </svg>
+                <span>English</span>
+                <svg
+                  class="chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <div
+                class="language-dropdown"
+                role="menu"
+                aria-label="Language options"
+              >
+                <button
+                  class="language-option active"
+                  role="menuitem"
+                  data-lang="en"
+                >
+                  English
+                </button>
+                <button class="language-option" role="menuitem" data-lang="ar">
+                  العربية
+                </button>
+              </div>
+            </div>
+            <button class="signin-btn" aria-label="Sign in to your account">
+              Sign In
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="main-content" role="main">
+      <div
+        class="hero-bg"
+        style="
+          background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)),
+            url('https://m.media-amazon.com/images/S/pv-target-images/9c88fb138424cbdc0eb3ca6e0b04f5eb0dd2c3e32d9e1df6e8a4e7ff5c8f4e9f._UR1920,1080_SX720_FMjpg_.jpg')
+              center/cover no-repeat;
+        "
+        role="img"
+        aria-label="Netflix hero background"
+      ></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h2 class="hero-title">Unlimited movies, TV shows, and more</h2>
+        <p class="hero-subtitle">Starts at EGP 100. Cancel anytime.</p>
+        <p class="hero-text">
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+        <form class="hero-form" novalidate="" aria-label="Email signup form">
+          <label for="hero-email" class="visually-hidden">Email address</label>
+          <input
+            type="email"
+            id="hero-email"
+            class="email-input"
+            placeholder="Email address"
+            required=""
+            aria-required="true"
+            aria-invalid="false"
+          />
+          <button
+            type="submit"
+            class="get-started-btn"
+            aria-label="Get started with Netflix"
+          >
+            Get Started
+            <svg
+              class="arrow-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending" aria-labelledby="trending-title">
+      <div class="container">
+        <h2 id="trending-title" class="section-title">Trending Now</h2>
+        <div class="trending-grid" role="list">
+          <div class="trending-item" role="listitem">
+            <div class="rank-number" aria-hidden="true">1</div>
+            <div
+              class="trending-card"
+              style="
+                opacity: 0;
+                animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+              "
+            >
+              <img
+                src="https://i.pinimg.com/736x/9c/82/7e/9c827ef10c0431ae550c66d257a5b0aa.jpg"
+                alt="Stranger Things - Rank 1 trending show"
+                loading="lazy"
+                width="300"
+                height="450"
+                class="loaded"
+              />
+              <div class="card-overlay">
+                <span class="card-title">Stranger Things</span>
+              </div>
+            </div>
+          </div>
+          <div class="trending-item" role="listitem">
+            <div class="rank-number" aria-hidden="true">2</div>
+            <div
+              class="trending-card"
+              style="
+                opacity: 0;
+                animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+              "
+            >
+              <img
+                src="https://images-cdn.ubuy.ae/64efda27ec49f86e4c6ce257-wednesday-tv-show-poster-wednesday.jpg"
+                alt="Wednesday - Rank 2 trending show"
+                loading="lazy"
+                width="300"
+                height="450"
+                class="loaded"
+              />
+              <div class="card-overlay">
+                <span class="card-title">Wednesday</span>
+              </div>
+            </div>
+          </div>
+          <div class="trending-item" role="listitem">
+            <div class="rank-number" aria-hidden="true">3</div>
+            <div
+              class="trending-card"
+              style="
+                opacity: 0;
+                animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+              "
+            >
+              <img
+                src="https://i.pinimg.com/474x/6e/4d/00/6e4d00da6c40940af18e84b6479c232f.jpg"
+                alt="The Witcher - Rank 3 trending show"
+                loading="lazy"
+                width="300"
+                height="450"
+                class="loaded"
+              />
+              <div class="card-overlay">
+                <span class="card-title">The Witcher</span>
+              </div>
+            </div>
+          </div>
+          <div class="trending-item" role="listitem">
+            <div class="rank-number" aria-hidden="true">4</div>
+            <div
+              class="trending-card"
+              style="
+                opacity: 0;
+                animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+              "
+            >
+              <img
+                src="https://m.media-amazon.com/images/M/MV5BYmQ4YWMxYjUtNjZmYi00MDQ1LWFjMjMtNjA5ZDdiYjdiODU5XkEyXkFqcGdeQXVyMTMzNDExODE5._V1_FMjpg_UX1000_.jpg"
+                alt="Breaking Bad - Rank 4 trending show"
+                loading="lazy"
+                width="300"
+                height="450"
+                class="loaded"
+              />
+              <div class="card-overlay">
+                <span class="card-title">Breaking Bad</span>
+              </div>
+            </div>
+          </div>
+          <div class="trending-item" role="listitem">
+            <div class="rank-number" aria-hidden="true">5</div>
+            <div
+              class="trending-card"
+              style="
+                opacity: 0;
+                animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+              "
+            >
+              <img
+                src="https://cdn.europosters.eu/image/750/120012.jpg"
+                alt="Squid Game - Rank 5 trending show"
+                loading="lazy"
+                width="300"
+                height="450"
+                class="loaded"
+              />
+              <div class="card-overlay">
+                <span class="card-title">Squid Game</span>
+              </div>
+            </div>
+          </div>
+          <div class="trending-item" role="listitem">
+            <div class="rank-number" aria-hidden="true">6</div>
+            <div
+              class="trending-card"
+              style="
+                opacity: 0;
+                animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+              "
+            >
+              <img
+                src="https://m.media-amazon.com/images/I/91fNL3q0hYS.jpg"
+                alt="Money Heist - Rank 6 trending show"
+                loading="lazy"
+                width="300"
+                height="450"
+                class="loaded"
+              />
+              <div class="card-overlay">
+                <span class="card-title">Money Heist</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title" class="section-title">More Reasons to Join</h2>
+        <div class="features-grid">
+          <article
+            class="feature-card"
+            style="
+              opacity: 0;
+              animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+            "
+          >
+            <div class="feature-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+                <polyline points="17 2 12 7 7 2"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">Enjoy on your TV</h3>
+            <p class="feature-description">
+              Watch on Smart TVs, PlayStation, Xbox, Chromecast, Apple TV,
+              Blu-ray players, and more.
+            </p>
+          </article>
+          <article
+            class="feature-card"
+            style="
+              opacity: 0;
+              animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+            "
+          >
+            <div class="feature-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Download your shows to watch offline</h3>
+            <p class="feature-description">
+              Save your favorites easily and always have something to watch.
+            </p>
+          </article>
+          <article
+            class="feature-card"
+            style="
+              opacity: 0;
+              animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+            "
+          >
+            <div class="feature-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Watch everywhere</h3>
+            <p class="feature-description">
+              Stream unlimited movies and TV shows on your phone, tablet,
+              laptop, and TV.
+            </p>
+          </article>
+          <article
+            class="feature-card"
+            style="
+              opacity: 0;
+              animation: 0.6s ease 0s 1 normal forwards running fadeInUp;
+            "
+          >
+            <div class="feature-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3 class="feature-title">Create profiles for kids</h3>
+            <p class="feature-description">
+              Send kids on adventures with their favorite characters in a space
+              made just for them—free with your membership.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container-small">
+        <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" aria-expanded="false">
+                <span>What is Netflix?</span>
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-answer" role="region">
+              <p>
+                Netflix is a streaming service that offers a wide variety of
+                award-winning TV shows, movies, anime, documentaries, and more
+                on thousands of internet-connected devices. You can watch as
+                much as you want, whenever you want without a single commercial
+                – all for one low monthly price.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" aria-expanded="false">
+                <span>How much does Netflix cost?</span>
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-answer" role="region">
+              <p>
+                Watch Netflix on your smartphone, tablet, Smart TV, laptop, or
+                streaming device, all for one fixed monthly fee. Plans range
+                from EGP 100 to EGP 200 a month. No extra costs, no contracts.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" aria-expanded="false">
+                <span>Where can I watch?</span>
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-answer" role="region">
+              <p>
+                Watch anywhere, anytime. Sign in with your Netflix account to
+                watch instantly on the web at netflix.com from your personal
+                computer or on any internet-connected device that offers the
+                Netflix app, including smart TVs, smartphones, tablets,
+                streaming media players and game consoles.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" aria-expanded="false">
+                <span>How do I cancel?</span>
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-answer" role="region">
+              <p>
+                Netflix is flexible. There are no pesky contracts and no
+                commitments. You can easily cancel your account online in two
+                clicks. There are no cancellation fees – start or stop your
+                account anytime.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" aria-expanded="false">
+                <span>What can I watch on Netflix?</span>
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-answer" role="region">
+              <p>
+                Netflix has an extensive library of feature films,
+                documentaries, TV shows, anime, award-winning Netflix originals,
+                and more. Watch as much as you want, anytime you want.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" aria-expanded="false">
+                <span>Is Netflix good for kids?</span>
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-answer" role="region">
+              <p>
+                The Netflix Kids experience is included in your membership to
+                give parents control while kids enjoy family-friendly TV shows
+                and movies in their own space. Kids profiles come with
+                PIN-protected parental controls.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="faq-cta">
+          <p class="faq-cta-text">
+            Ready to watch? Enter your email to create or restart your
+            membership.
+          </p>
+          <form class="hero-form" novalidate="" aria-label="Email signup form">
+            <label for="footer-email" class="visually-hidden"
+              >Email address</label
+            >
+            <input
+              type="email"
+              id="footer-email"
+              class="email-input"
+              placeholder="Email address"
+              required=""
+              aria-required="true"
+              aria-invalid="false"
+            />
+            <button
+              type="submit"
+              class="get-started-btn"
+              aria-label="Get started with Netflix"
+            >
+              Get Started
+              <svg
+                class="arrow-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <p class="footer-question">
+          Questions?
+          <a href="#" aria-label="Contact Netflix support">Contact us</a>
+        </p>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <div class="footer-column">
+            <a href="#">FAQ</a>
+            <a href="#">Investor Relations</a>
+            <a href="#">Privacy</a>
+            <a href="#">Speed Test</a>
+          </div>
+          <div class="footer-column">
+            <a href="#">Help Center</a>
+            <a href="#">Jobs</a>
+            <a href="#">Cookie Preferences</a>
+            <a href="#">Legal Notices</a>
+          </div>
+          <div class="footer-column">
+            <a href="#">Account</a>
+            <a href="#">Ways to Watch</a>
+            <a href="#">Corporate Information</a>
+            <a href="#">Only on Netflix</a>
+          </div>
+          <div class="footer-column">
+            <a href="#">Media Center</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Contact Us</a>
+          </div>
+        </nav>
+        <div class="language-selector">
+          <button
+            class="language-btn footer-lang"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-label="Select language"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+            <span>English</span>
+            <svg
+              class="chevron"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div
+            class="language-dropdown"
+            role="menu"
+            aria-label="Language options"
+          >
+            <button
+              class="language-option active"
+              role="menuitem"
+              data-lang="en"
+            >
+              English
+            </button>
+            <button class="language-option" role="menuitem" data-lang="ar">
+              العربية
+            </button>
+          </div>
+        </div>
+        <p class="footer-country">Netflix Egypt</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer=""></script>
+  </body>
+</html>
